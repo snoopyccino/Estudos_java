@@ -2,34 +2,44 @@ package questao05;
 
 public class Palestrante {
 
-	   private String Nome;
-	    private String AreaAtuacao;
-	    private String Titulacao;
+    private String nome;
+    private String areaAtuacao;
+    private String titulacao;
 
-	    public void setNome(String nome) {
-	        this.Nome = nome;
-	    }
+    public Palestrante() {}
 
-	    public void setAreaAtuacao(String area) {
-	        this.AreaAtuacao = area;
-	    }
+    public Palestrante(String nome, String areaAtuacao, String titulacao) {
+        this.nome = nome;
+        this.areaAtuacao = areaAtuacao;
+        this.titulacao = titulacao;
+    }
 
-	    public void setTitulacao(String titulacao) {
-	        this.Titulacao = titulacao;
-	    }
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
 
-	    public String getNome() {
-	        return this.Nome;
-	    }
+    public void setAreaAtuacao(String areaAtuacao) {
+        this.areaAtuacao = areaAtuacao;
+    }
 
-	    public String getAreaAtuacao() {
-	        return this.AreaAtuacao;
-	    }
+    public void setTitulacao(String titulacao) {
+        this.titulacao = titulacao;
+    }
 
-	    public String getTitulacao() {
-	        return this.Titulacao;
-	    }
-	    public String toString() {
-			return " Nome: " + Nome + " -  Area de atuacao: " + AreaAtuacao + " - Titulacao: " + Titulacao;
-		}
-	}
+    public String getNome() {
+        return this.nome;
+    }
+
+    public String getAreaAtuacao() {
+        return this.areaAtuacao;
+    }
+
+    public String getTitulacao() {
+        return this.titulacao;
+    }
+
+    public String toString() {
+        return "Nome: " + nome + " - Area de atuacao: " + areaAtuacao + " - Titulacao: " + titulacao;
+    }
+
+}
