@@ -2,36 +2,48 @@ package questao07;
 
 public class Funcionario {
 
-    private String Nome;
-    private String Matricula;
-    private double Salario;
+    private String nome;
+    private String matricula;
+    private double salario;
+
+    public Funcionario() {}
+
+    public Funcionario(String nome, String matricula, double salario) {
+        this.nome = nome;
+        this.matricula = matricula;
+        setSalario(salario);
+    }
 
     public void setNome(String nome) {
-        this.Nome = nome;
+        this.nome = nome;
     }
 
     public void setMatricula(String matricula) {
-        this.Matricula = matricula;
+        this.matricula = matricula;
     }
 
     public void setSalario(double salario) {
-        if (salario >= 0) {
-            this.Salario = salario;
+        if(salario >= 0) {
+            this.salario = salario;
+        } else {
+            this.salario = 0;
         }
     }
 
     public String getNome() {
-        return this.Nome;
+        return this.nome;
     }
 
     public String getMatricula() {
-        return this.Matricula;
+        return this.matricula;
     }
 
     public double getSalario() {
-        return this.Salario;
+        return this.salario;
     }
+
     public String toString() {
-		return " Nome: " + Nome + " -  Salario: " + Salario + " - Matricula: " + Matricula;
-	}
+        return "Nome: " + nome + " - Matricula: " + matricula + " - Salario: " + salario;
+    }
+
 }
