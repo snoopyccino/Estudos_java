@@ -1,28 +1,45 @@
 package questao10;
 
 public class Projeto {
-	private String Nome;
-	private String prazo;
-	private String Status;
-		
-	public void setNome(String nome) {
-		this.Nome = nome;
-	}
-	public void setStatus(String Numero) {
-		this.Status = Numero;
-	}
-	public void setPrazo (String Documento) {
-		this.prazo = Documento;
-	}
 
-	
-	public String getPrazo () {
-		return this.prazo;
-	}
-	public String getStatus() {
-		return this.Status;
-	}
-	public String getNome () {
-		return this.Nome;
-	}	
+    private String nome;
+    private String prazo;
+    private String status;
+
+    public Projeto() {}
+
+    public Projeto(String nome, String prazo, String status) {
+        this.nome = nome;
+        this.prazo = prazo;
+        this.status = status;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setPrazo(String prazo) {
+        this.prazo = prazo;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getNome() {
+        return this.nome;
+    }
+
+    public String getPrazo() {
+        return this.prazo;
+    }
+
+    public String getStatus() {
+        return this.status;
+    }
+
+    public String toString() {
+        return "Nome: " + nome + " - Prazo: " + prazo + " - Status: " + status;
+    }
+
 }
