@@ -2,33 +2,42 @@ package questao09;
 
 public class TesteTurista {
 
-	public static void Cliente() {
-		Cliente C1 = new Cliente();
-		C1.setCPF("534-346-343-23");
-		C1.setNome("Andre");
-		C1.setTelefone("71 932812123");
-		System.out.println(C1);
-	}
-	public static void GuiaTuristico() {
-		GuiaTuristico G1 = new GuiaTuristico();
-		G1.setNome("Joao");
-		G1.setIdioma("Ingles");
-		G1.setRegistro("5043920");
-		System.out.println(G1);
-		
-	}
-	public static void PacoteDeViagem() {
-	PacoteViagem P1 = new PacoteViagem();
-	P1.setDuracao(50);
-	P1.setDestino("Afeganistao");
-	P1.setValor(50.43);
-	System.out.println(P1);
-	}
-		
-		public static void main(String[] args) {
-		Cliente();
-		GuiaTuristico();
-		PacoteDeViagem();
-		}
+    public static void cliente() {
 
-	}
+        Cliente c1 = new Cliente();
+        System.out.println(c1);
+
+        Cliente c2 = new Cliente("Mariana", "12345678900", "71977777777");
+        System.out.println(c2);
+
+    }
+
+    public static void pacoteViagem() {
+
+        PacoteViagem p1 = new PacoteViagem();
+        System.out.println(p1);
+
+        PacoteViagem p2 = new PacoteViagem("Salvador", 1800.0, 5);
+        System.out.println(p2);
+
+    }
+
+    public static void guiaTuristico() {
+
+        GuiaTuristico g1 = new GuiaTuristico();
+        System.out.println(g1);
+
+        GuiaTuristico g2 = new GuiaTuristico("Roberto", "Ingles", "GT123");
+        System.out.println(g2);
+
+    }
+
+    public static void main(String[] args) {
+
+        cliente();
+        pacoteViagem();
+        guiaTuristico();
+
+    }
+
+}
