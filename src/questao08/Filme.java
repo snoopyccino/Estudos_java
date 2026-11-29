@@ -2,34 +2,44 @@ package questao08;
 
 public class Filme {
 
-    private String Titulo;
-    private int Duracao;
-    private String Classificacao;
+    private String titulo;
+    private int duracao;
+    private String classificacao;
+
+    public Filme() {}
+
+    public Filme(String titulo, int duracao, String classificacao) {
+        this.titulo = titulo;
+        this.duracao = duracao;
+        this.classificacao = classificacao;
+    }
 
     public void setTitulo(String titulo) {
-        this.Titulo = titulo;
+        this.titulo = titulo;
     }
 
     public void setDuracao(int duracao) {
-        this.Duracao = duracao;
+        this.duracao = duracao;
     }
 
     public void setClassificacao(String classificacao) {
-        this.Classificacao = classificacao;
+        this.classificacao = classificacao;
     }
 
     public String getTitulo() {
-        return this.Titulo;
+        return this.titulo;
     }
 
     public int getDuracao() {
-        return this.Duracao;
+        return this.duracao;
     }
 
     public String getClassificacao() {
-        return this.Classificacao;
+        return this.classificacao;
     }
+
     public String toString() {
-		return " Titulo: " + Titulo + " -  Duracao: " + Duracao + " - Classificacao: " + Classificacao;
-	}
-} 
+        return "Titulo: " + titulo + " - Duracao: " + duracao + " - Classificacao: " + classificacao;
+    }
+
+}
