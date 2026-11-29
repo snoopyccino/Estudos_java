@@ -2,38 +2,52 @@ package questao09;
 
 public class PacoteViagem {
 
-	   private String Destino;
-	    private double Valor;
-	    private int Duracao;
+    private String destino;
+    private double valor;
+    private int duracao;
 
-	    public void setDestino(String destino) {
-	        this.Destino = destino;
-	    }
+    public PacoteViagem() {}
 
-	    public void setValor(double valor) {
-	        if (valor > 0) {
-	            this.Valor = valor;
-	        }
-	    }
+    public PacoteViagem(String destino, double valor, int duracao) {
+        this.destino = destino;
+        setValor(valor);
+        setDuracao(duracao);
+    }
 
-	    public void setDuracao(int duracao) {
-	        if (duracao > 0) {
-	            this.Duracao = duracao;
-	        }
-	    }
+    public void setDestino(String destino) {
+        this.destino = destino;
+    }
 
-	    public String getDestino() {
-	        return this.Destino;
-	    }
+    public void setValor(double valor) {
+        if(valor > 0) {
+            this.valor = valor;
+        } else {
+            this.valor = 0;
+        }
+    }
 
-	    public double getValor() {
-	        return this.Valor;
-	    }
+    public void setDuracao(int duracao) {
+        if(duracao > 0) {
+            this.duracao = duracao;
+        } else {
+            this.duracao = 0;
+        }
+    }
 
-	    public int getDuracao() {
-	        return this.Duracao;
-	    }
-	    public String toString() {
-			return " Destino: " + Destino + " -  Valor: " + Valor + " - Duracao: " + Duracao;
-		}
-	}
+    public String getDestino() {
+        return this.destino;
+    }
+
+    public double getValor() {
+        return this.valor;
+    }
+
+    public int getDuracao() {
+        return this.duracao;
+    }
+
+    public String toString() {
+        return "Destino: " + destino + " - Valor: " + valor + " - Duracao: " + duracao;
+    }
+
+}
