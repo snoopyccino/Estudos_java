@@ -2,34 +2,44 @@ package questao07;
 
 public class Cargo {
 
-    private String Titulo;
-    private String Nivel;
-    private String Descricao;
+    private String titulo;
+    private String nivel;
+    private String descricao;
+
+    public Cargo() {}
+
+    public Cargo(String titulo, String nivel, String descricao) {
+        this.titulo = titulo;
+        this.nivel = nivel;
+        this.descricao = descricao;
+    }
 
     public void setTitulo(String titulo) {
-        this.Titulo = titulo;
+        this.titulo = titulo;
     }
 
     public void setNivel(String nivel) {
-        this.Nivel = nivel;
+        this.nivel = nivel;
     }
 
     public void setDescricao(String descricao) {
-        this.Descricao = descricao;
+        this.descricao = descricao;
     }
 
     public String getTitulo() {
-        return this.Titulo;
+        return this.titulo;
     }
 
     public String getNivel() {
-        return this.Nivel;
+        return this.nivel;
     }
 
     public String getDescricao() {
-        return this.Descricao;
+        return this.descricao;
     }
+
     public String toString() {
-		return " Titulo: " + Titulo + " -  Nivel: " + Nivel + " - Descricao: " + Descricao;
-	}
+        return "Titulo: " + titulo + " - Nivel: " + nivel + " - Descricao: " + descricao;
+    }
+
 }
