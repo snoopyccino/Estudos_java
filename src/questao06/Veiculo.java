@@ -2,36 +2,48 @@ package questao06;
 
 public class Veiculo {
 
-    private String Modelo;
-    private String Marca;
-    private double Valor;
+    private String modelo;
+    private String marca;
+    private double valor;
+
+    public Veiculo() {}
+
+    public Veiculo(String modelo, String marca, double valor) {
+        this.modelo = modelo;
+        this.marca = marca;
+        setValor(valor);
+    }
 
     public void setModelo(String modelo) {
-        this.Modelo = modelo;
+        this.modelo = modelo;
     }
 
     public void setMarca(String marca) {
-        this.Marca = marca;
+        this.marca = marca;
     }
 
     public void setValor(double valor) {
-        if (valor >= 0) {
-            this.Valor = valor;
+        if(valor >= 0) {
+            this.valor = valor;
+        } else {
+            this.valor = 0;
         }
     }
 
     public String getModelo() {
-        return this.Modelo;
+        return this.modelo;
     }
 
     public String getMarca() {
-        return this.Marca;
+        return this.marca;
     }
 
     public double getValor() {
-        return this.Valor;
+        return this.valor;
     }
+
     public String toString() {
-		return " Modelo: " + Modelo + " -  Marca: " + Marca + " - Valor: " + Valor;
-	}
+        return "Modelo: " + modelo + " - Marca: " + marca + " - Valor: " + valor;
+    }
+
 }
