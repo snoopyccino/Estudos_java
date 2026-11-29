@@ -2,34 +2,44 @@ package questao07;
 
 public class Departamento {
 
-    private String Nome;
-    private String Ramal;
-    private String Localizacao;
+    private String nome;
+    private String ramal;
+    private String localizacao;
+
+    public Departamento() {}
+
+    public Departamento(String nome, String ramal, String localizacao) {
+        this.nome = nome;
+        this.ramal = ramal;
+        this.localizacao = localizacao;
+    }
 
     public void setNome(String nome) {
-        this.Nome = nome;
+        this.nome = nome;
     }
 
     public void setRamal(String ramal) {
-        this.Ramal = ramal;
+        this.ramal = ramal;
     }
 
     public void setLocalizacao(String localizacao) {
-        this.Localizacao = localizacao;
+        this.localizacao = localizacao;
     }
 
     public String getNome() {
-        return this.Nome;
+        return this.nome;
     }
 
     public String getRamal() {
-        return this.Ramal;
+        return this.ramal;
     }
 
     public String getLocalizacao() {
-        return this.Localizacao;
+        return this.localizacao;
     }
+
     public String toString() {
-		return " Nome: " + Nome + " -  Ramal: " + Ramal + " - Localizacao: " + Localizacao;
-	}
+        return "Nome: " + nome + " - Ramal: " + ramal + " - Localizacao: " + localizacao;
+    }
+
 }
