@@ -2,34 +2,44 @@ package questao09;
 
 public class GuiaTuristico {
 
-	  private String Nome;
-	    private String Idioma;
-	    private String Registro;
+    private String nome;
+    private String idioma;
+    private String registro;
 
-	    public void setNome(String nome) {
-	        this.Nome = nome;
-	    }
+    public GuiaTuristico() {}
 
-	    public void setIdioma(String idioma) {
-	        this.Idioma = idioma;
-	    }
+    public GuiaTuristico(String nome, String idioma, String registro) {
+        this.nome = nome;
+        this.idioma = idioma;
+        this.registro = registro;
+    }
 
-	    public void setRegistro(String registro) {
-	        this.Registro = registro;
-	    }
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
 
-	    public String getNome() {
-	        return this.Nome;
-	    }
+    public void setIdioma(String idioma) {
+        this.idioma = idioma;
+    }
 
-	    public String getIdioma() {
-	        return this.Idioma;
-	    }
+    public void setRegistro(String registro) {
+        this.registro = registro;
+    }
 
-	    public String getRegistro() {
-	        return this.Registro;
-	    }
-	    public String toString() {
-			return " Nome: " + Nome + " -  Idioma: " + Idioma + " - Registro: " + Registro;
-		}
-	}
+    public String getNome() {
+        return this.nome;
+    }
+
+    public String getIdioma() {
+        return this.idioma;
+    }
+
+    public String getRegistro() {
+        return this.registro;
+    }
+
+    public String toString() {
+        return "Nome: " + nome + " - Idioma: " + idioma + " - Registro: " + registro;
+    }
+
+}
