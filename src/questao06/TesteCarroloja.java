@@ -2,34 +2,42 @@ package questao06;
 
 public class TesteCarroloja {
 
+    public static void cliente() {
 
-	public static void Cliente() {
-		Cliente C1 = new Cliente();
-		C1.setCPF("544-432-132-32");
-		C1.setNome("Carlos");
-		C1.setTelefone("71997232012");
-		System.out.println(C1);
-		
-	}
-	public static void Veiculo() {
-		Veiculo V1 = new Veiculo();
-		V1.setMarca("Toyota");
-		V1.setModelo("Sedan");
-		V1.setValor(100000.23);
-		System.out.println(V1);
-	}
-	public static void Vendedor() {
-		Vendedor VE1 = new Vendedor();
-		VE1.setComissao(5000);
-		VE1.setMatricula("543432");
-		VE1.setNome("Pedro");
-		System.out.println(VE1);
-	}
-		
-		public static void main(String[] args) {
-		Cliente();
-		Veiculo();
-		Vendedor();
-		}
+        Cliente c1 = new Cliente();
+        System.out.println(c1);
 
-	}
+        Cliente c2 = new Cliente("Pedro", "12345678900", "71988888888");
+        System.out.println(c2);
+
+    }
+
+    public static void veiculo() {
+
+        Veiculo v1 = new Veiculo();
+        System.out.println(v1);
+
+        Veiculo v2 = new Veiculo("Onix", "Chevrolet", 85000.0);
+        System.out.println(v2);
+
+    }
+
+    public static void vendedor() {
+
+        Vendedor v1 = new Vendedor();
+        System.out.println(v1);
+
+        Vendedor v2 = new Vendedor("Lucas", "V001", 1500.0);
+        System.out.println(v2);
+
+    }
+
+    public static void main(String[] args) {
+
+        cliente();
+        veiculo();
+        vendedor();
+
+    }
+
+}
