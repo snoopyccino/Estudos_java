@@ -2,24 +2,32 @@ package questao06;
 
 public class Cliente {
 
-    private String Nome;
+    private String nome;
     private String CPF;
-    private String Telefone;
+    private String telefone;
 
-    public void setNome(String nome) {
-        this.Nome = nome;
+    public Cliente() {}
+
+    public Cliente(String nome, String CPF, String telefone) {
+        this.nome = nome;
+        this.CPF = CPF;
+        this.telefone = telefone;
     }
 
-    public void setCPF(String cpf) {
-        this.CPF = cpf;
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public void setCPF(String CPF) {
+        this.CPF = CPF;
     }
 
     public void setTelefone(String telefone) {
-        this.Telefone = telefone;
+        this.telefone = telefone;
     }
 
     public String getNome() {
-        return this.Nome;
+        return this.nome;
     }
 
     public String getCPF() {
@@ -27,9 +35,11 @@ public class Cliente {
     }
 
     public String getTelefone() {
-        return this.Telefone;
+        return this.telefone;
     }
+
     public String toString() {
-		return " Nome: " + Nome + " -  CPF: " + CPF + " - Telefone : " + Telefone;
-	}
+        return "Nome: " + nome + " - CPF: " + CPF + " - Telefone: " + telefone;
+    }
+
 }
